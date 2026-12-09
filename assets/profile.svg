@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1384" viewBox="0 0 1000 1384" role="img" aria-labelledby="title desc">
 <title id="title">陈民振 · GitHub 个人主页</title>
-<desc id="desc">已合并 23 个 PR，近30天 22 个。PyTorch 与 FastAPI 学习项目。</desc>
+<desc id="desc">已合并 23 个 PR，近30天 20 个。PyTorch 与 FastAPI 学习项目。</desc>
 <rect width="100%" height="100%" fill="#ffffff"/>
 <style>text{font-family:Segoe UI,Arial,Microsoft YaHei,sans-serif;fill:#1f2328}.muted{fill:#697586}.label{fill:#8250df;font-family:monospace;letter-spacing:3px}.mono{font-family:monospace}</style>
 <text x="56" y="55" font-size="13" class="label" font-weight="400">▪ LEARNING IN PUBLIC · PYTHON</text>
@@ -13,49 +13,47 @@
 <path d="M56 352H944" stroke="#e8ecf1"/>
 <text x="56" y="440" font-size="72" class="" font-weight="700">23</text>
 <text x="180" y="440" font-size="24" class="" font-weight="600">个 PR 已合并</text>
-<text x="56" y="478" font-size="16" class="muted" font-weight="400">23 个提给他人仓库 · 近 30 天 +22</text>
+<text x="56" y="478" font-size="16" class="muted" font-weight="400">23 个提给他人仓库 · 近 30 天 +20</text>
 <path d="M56 557H944" stroke="#e8ecf1"/>
+<circle cx="332" cy="548" r="4" fill="#8250df"/>
+<circle cx="332" cy="535" r="4" fill="#8250df"/>
+<circle cx="332" cy="522" r="4" fill="#8250df"/>
+<circle cx="332" cy="509" r="4" fill="#8250df"/>
+<text x="326" y="490" font-size="10" class="label" font-weight="400">7</text>
 <circle cx="362" cy="548" r="4" fill="#8250df"/>
 <circle cx="362" cy="535" r="4" fill="#8250df"/>
 <circle cx="362" cy="522" r="4" fill="#8250df"/>
-<circle cx="362" cy="509" r="4" fill="#8250df"/>
-<text x="356" y="490" font-size="10" class="label" font-weight="400">7</text>
-<circle cx="392" cy="548" r="4" fill="#8250df"/>
-<circle cx="392" cy="535" r="4" fill="#8250df"/>
-<circle cx="392" cy="522" r="4" fill="#8250df"/>
-<circle cx="152" cy="548" r="4" fill="#8250df"/>
-<circle cx="152" cy="535" r="4" fill="#8250df"/>
-<circle cx="152" cy="522" r="4" fill="#8250df"/>
-<circle cx="152" cy="509" r="4" fill="#8250df"/>
-<text x="146" y="490" font-size="10" class="label" font-weight="400">5</text>
-<circle cx="812" cy="548" r="4" fill="#8250df"/>
-<circle cx="62" cy="548" r="4" fill="#8250df"/>
-<circle cx="62" cy="535" r="4" fill="#8250df"/>
-<circle cx="242" cy="548" r="4" fill="#8250df"/>
-<circle cx="692" cy="548" r="4" fill="#8250df"/>
-<circle cx="692" cy="535" r="4" fill="#8250df"/>
 <circle cx="122" cy="548" r="4" fill="#8250df"/>
-<text x="56" y="585" font-size="12" class="muted" font-weight="400">2026-11-09</text>
-<text x="862" y="585" font-size="12" class="muted" font-weight="400">2026-12-08</text>
+<circle cx="122" cy="535" r="4" fill="#8250df"/>
+<circle cx="122" cy="522" r="4" fill="#8250df"/>
+<circle cx="122" cy="509" r="4" fill="#8250df"/>
+<text x="116" y="490" font-size="10" class="label" font-weight="400">5</text>
+<circle cx="782" cy="548" r="4" fill="#8250df"/>
+<circle cx="212" cy="548" r="4" fill="#8250df"/>
+<circle cx="662" cy="548" r="4" fill="#8250df"/>
+<circle cx="662" cy="535" r="4" fill="#8250df"/>
+<circle cx="92" cy="548" r="4" fill="#8250df"/>
+<text x="56" y="585" font-size="12" class="muted" font-weight="400">2026-11-10</text>
+<text x="862" y="585" font-size="12" class="muted" font-weight="400">2026-12-09</text>
 <text x="56" y="640" font-size="20" class="mono" font-weight="600">zhayujie/CowAgent</text>
 <text x="720" y="640" font-size="17" class="" font-weight="400">6 个 PR</text>
-<text x="845" y="640" font-size="15" class="muted" font-weight="400">☆ 48277</text>
+<text x="845" y="640" font-size="15" class="muted" font-weight="400">☆ 48288</text>
 <path d="M56 664H944" stroke="#e8ecf1"/>
 <text x="56" y="704" font-size="20" class="mono" font-weight="600">langgenius/dify</text>
 <text x="720" y="704" font-size="17" class="" font-weight="400">4 个 PR</text>
-<text x="845" y="704" font-size="15" class="muted" font-weight="400">☆ 162635</text>
+<text x="845" y="704" font-size="15" class="muted" font-weight="400">☆ 162730</text>
 <path d="M56 728H944" stroke="#e8ecf1"/>
 <text x="56" y="768" font-size="20" class="mono" font-weight="600">NPC-Worldwide/npcpy</text>
 <text x="720" y="768" font-size="17" class="" font-weight="400">3 个 PR</text>
-<text x="845" y="768" font-size="15" class="muted" font-weight="400">☆ 1538</text>
+<text x="845" y="768" font-size="15" class="muted" font-weight="400">☆ 1539</text>
 <path d="M56 792H944" stroke="#e8ecf1"/>
 <text x="56" y="832" font-size="20" class="mono" font-weight="600">assafelovic/gpt-researcher</text>
 <text x="720" y="832" font-size="17" class="" font-weight="400">2 个 PR</text>
-<text x="845" y="832" font-size="15" class="muted" font-weight="400">☆ 31105</text>
+<text x="845" y="832" font-size="15" class="muted" font-weight="400">☆ 31118</text>
 <path d="M56 856H944" stroke="#e8ecf1"/>
 <text x="56" y="896" font-size="20" class="mono" font-weight="600">openlit/openlit</text>
 <text x="720" y="896" font-size="17" class="" font-weight="400">2 个 PR</text>
-<text x="845" y="896" font-size="15" class="muted" font-weight="400">☆ 3140</text>
+<text x="845" y="896" font-size="15" class="muted" font-weight="400">☆ 3144</text>
 <path d="M56 920H944" stroke="#e8ecf1"/>
 <text x="56" y="960" font-size="20" class="mono" font-weight="600">polyuiislab-org/infiAgent</text>
 <text x="720" y="960" font-size="17" class="" font-weight="400">1 个 PR</text>
@@ -70,5 +68,5 @@
 <text x="835" y="1192" font-size="15" class="label" font-weight="400">Python</text>
 <path d="M56 1250H944" stroke="#e8ecf1"/>
 <text x="56" y="1279" font-size="12" class="muted" font-weight="400">GitHub API · 每日自动更新</text>
-<text x="700" y="1279" font-size="12" class="muted" font-weight="400">2026-12-08 11:58 UTC</text>
+<text x="700" y="1279" font-size="12" class="muted" font-weight="400">2026-12-09 13:00 UTC</text>
 </svg>
