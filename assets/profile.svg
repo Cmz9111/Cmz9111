@@ -15,20 +15,20 @@
 <text x="180" y="440" font-size="24" class="" font-weight="600">个 PR 已合并</text>
 <text x="56" y="478" font-size="16" class="muted" font-weight="400">25 个提给他人仓库 · 近 30 天 +5</text>
 <path d="M56 557H944" stroke="#e8ecf1"/>
-<circle cx="752" cy="548" r="4" fill="#8250df"/>
-<circle cx="872" cy="548" r="4" fill="#8250df"/>
-<circle cx="332" cy="548" r="4" fill="#8250df"/>
-<circle cx="212" cy="548" r="4" fill="#8250df"/>
-<circle cx="212" cy="535" r="4" fill="#8250df"/>
-<text x="56" y="585" font-size="12" class="muted" font-weight="400">2026-11-25</text>
-<text x="862" y="585" font-size="12" class="muted" font-weight="400">2026-12-24</text>
+<circle cx="722" cy="548" r="4" fill="#8250df"/>
+<circle cx="842" cy="548" r="4" fill="#8250df"/>
+<circle cx="302" cy="548" r="4" fill="#8250df"/>
+<circle cx="182" cy="548" r="4" fill="#8250df"/>
+<circle cx="182" cy="535" r="4" fill="#8250df"/>
+<text x="56" y="585" font-size="12" class="muted" font-weight="400">2026-11-26</text>
+<text x="862" y="585" font-size="12" class="muted" font-weight="400">2026-12-25</text>
 <text x="56" y="640" font-size="20" class="mono" font-weight="600">zhayujie/CowAgent</text>
 <text x="720" y="640" font-size="17" class="" font-weight="400">6 个 PR</text>
-<text x="845" y="640" font-size="15" class="muted" font-weight="400">☆ 48483</text>
+<text x="845" y="640" font-size="15" class="muted" font-weight="400">☆ 48495</text>
 <path d="M56 664H944" stroke="#e8ecf1"/>
 <text x="56" y="704" font-size="20" class="mono" font-weight="600">langgenius/dify</text>
 <text x="720" y="704" font-size="17" class="" font-weight="400">4 个 PR</text>
-<text x="845" y="704" font-size="15" class="muted" font-weight="400">☆ 163622</text>
+<text x="845" y="704" font-size="15" class="muted" font-weight="400">☆ 163693</text>
 <path d="M56 728H944" stroke="#e8ecf1"/>
 <text x="56" y="768" font-size="20" class="mono" font-weight="600">NPC-Worldwide/npcpy</text>
 <text x="720" y="768" font-size="17" class="" font-weight="400">3 个 PR</text>
@@ -36,15 +36,15 @@
 <path d="M56 792H944" stroke="#e8ecf1"/>
 <text x="56" y="832" font-size="20" class="mono" font-weight="600">assafelovic/gpt-researcher</text>
 <text x="720" y="832" font-size="17" class="" font-weight="400">2 个 PR</text>
-<text x="845" y="832" font-size="15" class="muted" font-weight="400">☆ 31311</text>
+<text x="845" y="832" font-size="15" class="muted" font-weight="400">☆ 31326</text>
 <path d="M56 856H944" stroke="#e8ecf1"/>
 <text x="56" y="896" font-size="20" class="mono" font-weight="600">openlit/openlit</text>
 <text x="720" y="896" font-size="17" class="" font-weight="400">2 个 PR</text>
-<text x="845" y="896" font-size="15" class="muted" font-weight="400">☆ 3180</text>
+<text x="845" y="896" font-size="15" class="muted" font-weight="400">☆ 3182</text>
 <path d="M56 920H944" stroke="#e8ecf1"/>
 <text x="56" y="960" font-size="20" class="mono" font-weight="600">affaan-m/ECC</text>
 <text x="720" y="960" font-size="17" class="" font-weight="400">1 个 PR</text>
-<text x="845" y="960" font-size="15" class="muted" font-weight="400">☆ 327607</text>
+<text x="845" y="960" font-size="15" class="muted" font-weight="400">☆ 328352</text>
 <path d="M56 984H944" stroke="#e8ecf1"/>
 <text x="56" y="1054" font-size="13" class="label" font-weight="400">▪ LEARNING PROJECTS</text>
 <text x="56" y="1108" font-size="23" class="mono" font-weight="600">pytorch-learning</text>
@@ -55,5 +55,5 @@
 <text x="835" y="1192" font-size="15" class="label" font-weight="400">Python</text>
 <path d="M56 1250H944" stroke="#e8ecf1"/>
 <text x="56" y="1279" font-size="12" class="muted" font-weight="400">GitHub API · 每日自动更新</text>
-<text x="700" y="1279" font-size="12" class="muted" font-weight="400">2026-12-24 07:34 UTC</text>
+<text x="700" y="1279" font-size="12" class="muted" font-weight="400">2026-12-25 07:48 UTC</text>
 </svg>
